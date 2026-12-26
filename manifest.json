@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "martin-heidegger",
+  "slug": "martin-heidegger",
+  "short_slug": "heidegger",
+  "bot_name": "Martin Heidegger",
+  "thoth_card": "XIII Death",
+  "slot": "13",
+  "librarian_rank": 38,
+  "repo": "drewarrowood/martin-heidegger",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 4950180,
+    "sha256": "06d6e6b56f10df50c0890dbb0a959ce4c6f8c826ed87757238710808edd37e72",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "277a8d627ef25e2575b8894582850f9fbcd3d526bb01c596c750272bde328f11",
+    "WRITINGS.md": "fbe999b4a49b3443df98223c66f9459ba38c4646bd476d1bd05d122c3be43efc",
+    "library/INDEX.json": "78ca3f7b3c43a5f8a685a9c6a86a84a94cd8da843d9e2eb36d2296453f3486ce",
+    "portrait/SOURCE.txt": "de18f9cd3c207284cdf3d632623460c83cadbf60e190a27fd25bf24d14cc2ae8",
+    "portrait/avatar.gif": "06d6e6b56f10df50c0890dbb0a959ce4c6f8c826ed87757238710808edd37e72",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "4f966a0436eabc12ec45119e27daa6183e0ed17c7ce44149d1960fb4ac4379c4"
+  }
+}

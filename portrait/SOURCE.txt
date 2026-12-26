@@ -1,0 +1,7 @@
+Persona: Martin Heidegger
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 4950180
+SHA-256: 06d6e6b56f10df50c0890dbb0a959ce4c6f8c826ed87757238710808edd37e72
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
